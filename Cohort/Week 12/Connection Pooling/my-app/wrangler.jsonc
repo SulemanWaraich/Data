@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "my-app",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-06-28",
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "DATABASE_URL": "prisma+postgres://accelerate.prisma-data.net/?api_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcGlfa2V5IjoiMDFKWVhIWkJSWFJUUEFTTk1TVEZFQTNEREYiLCJ0ZW5hbnRfaWQiOiI2MzA5N2NjMzdmN2RhMjI5MTVhMDhhYTFiYzAyNGMyODQ4OWNiZjBjYmIxMjk1ZTJiMDY1ZGFjYTk5NjhjZjY0IiwiaW50ZXJuYWxfc2VjcmV0IjoiMmIwODhlNDUtYzc4ZS00NmUyLWI1YTQtOWY3ZjlkNDkwMjMzIn0.Bo8kPontY1AByy3YJLSg3EOnKcZvpzxjUOdai4vwyns"
+  }
+}
